@@ -1,0 +1,45 @@
+======================================================
+PANDUAN RUNNING WEB CYBERBULLYING DI WINDOWS
+======================================================
+
+TAHAP 1: Persiapan Wajib (Install Python)
+*Catatan: Lewati tahap ini jika laptop sudah terinstal Python.*
+1. Buka browser, download Python dari web resmi: https://www.python.org/downloads/
+2. Buka file installer yang sudah didownload.
+3. AWAS JEBAKAN: Di halaman awal instalasi bagian paling bawah, WAJIB CENTANG kotak bertuliskan "Add Python.exe to PATH".
+4. Klik "Install Now" dan tunggu sampai selesai.
+
+TAHAP 2: Buka Folder Proyek di CMD
+1. Ekstrak (Unzip) file proyek ini. Pastikan diekstrak sepenuhnya! Jangan dijalankan saat masih berbentuk .zip.
+2. Masuk ke dalam folder hasil ekstrak (pastikan kamu bisa melihat file app.py dan requirements.txt di dalamnya).
+3. Klik kiri pada "Address Bar" (kolom putih panjang di bagian atas jendela folder).
+4. Hapus tulisan alamatnya, ketik "cmd", lalu tekan Enter.
+5. Jendela layar hitam (Command Prompt/CMD) akan langsung terbuka.
+
+TAHAP 3: Setup Virtual Environment
+Di dalam layar hitam CMD tadi, ketik perintah berikut satu per satu dan tekan Enter:
+
+1. Buat ruang virtual:
+   python -m venv env
+
+2. Aktifkan ruang virtualnya:
+   env\Scripts\activate
+   (Ciri-ciri berhasil: Akan muncul tulisan "(env)" di sebelah kiri ketikanmu).
+
+TAHAP 4: Install Library
+Pastikan internet stabil. Ketik perintah ini secara berurutan:
+
+1. Install PyTorch versi ringan (CPU only) agar laptop tidak berat:
+   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+2. Install sisa library pendukung lainnya:
+   pip install -r requirements.txt
+
+TAHAP 5: Jalankan Aplikasi!
+Kalau semua proses instalasi sudah selesai tanpa error, jalankan perintah ini:
+
+   streamlit run app.py
+
+Browser utama akan otomatis terbuka dan menampilkan Dashboard Deteksi Cyberbullying.
+Jika browser tidak otomatis terbuka, copy link "http://localhost:8501" dari CMD dan paste ke browser secara manual.
+======================================================

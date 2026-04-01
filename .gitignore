@@ -1,0 +1,12 @@
+# Mengabaikan folder virtual environment
+env/
+
+# Mengabaikan file model AI yang ukurannya raksasa (>100MB)
+model_simpan/*.safetensors
+model_simpan/*.bin
+model_simpan/*.msgpack
+model_simpan/*.h5
+
+# Mengabaikan file sampah Python
+__pycache__/
+*.pyc

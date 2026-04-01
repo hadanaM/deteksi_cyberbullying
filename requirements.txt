@@ -1,0 +1,5 @@
+streamlit
+transformers
+shap
+numpy
+matplotlib
